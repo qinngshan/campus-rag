@@ -28,6 +28,9 @@ def main() -> None:
         print("\n引用来源：")
         for d, meta, dist in hits:
             print(f"  - {meta['source']} (余弦距离 {dist:.3f})")
+    elif cmd == "eval":
+        from src.eval_harness import main as eval_main
+        eval_main()
     else:
         print(f"未知命令：{cmd}")
         print(__doc__)

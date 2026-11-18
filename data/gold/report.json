@@ -1,0 +1,283 @@
+{
+  "n": 30,
+  "hit@k": 1.0,
+  "mrr": 0.917,
+  "faithfulness": 0.967,
+  "relevance": 1.0,
+  "latency_avg_s": 12.96,
+  "cost_total_yuan": 0.0448,
+  "tokens_in": 41053,
+  "tokens_out": 1854,
+  "rows": [
+    {
+      "question": "新大陆科技集团有什么 AI 岗位？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 358.11,
+      "cost": 0.0017
+    },
+    {
+      "question": "福州哪家公司有 LLM 评测团队？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.94,
+      "cost": 0.00143
+    },
+    {
+      "question": "中电福富的 AI 岗位是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.22,
+      "cost": 0.00154
+    },
+    {
+      "question": "丽珠集团福州福兴医药招什么 AI 岗位？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.65,
+      "cost": 0.00156
+    },
+    {
+      "question": "福建博通软件的 AI 岗位方向是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 2.09,
+      "cost": 0.00156
+    },
+    {
+      "question": "网龙网络做什么 AI 方向？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.29,
+      "cost": 0.00153
+    },
+    {
+      "question": "福昕软件做什么 AI 业务？",
+      "hit": true,
+      "mrr": 0.333,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.94,
+      "cost": 0.00153
+    },
+    {
+      "question": "美亚柏科的业务是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.01,
+      "cost": 0.0014
+    },
+    {
+      "question": "AI 应用软件工程师的职责是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.17,
+      "cost": 0.00158
+    },
+    {
+      "question": "AI 应用开发工程师（大模型方向）做什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": false,
+      "relevant": true,
+      "latency": 1.66,
+      "cost": 0.00193
+    },
+    {
+      "question": "测试开发工程师·AI 模型评测方向做什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.14,
+      "cost": 0.00165
+    },
+    {
+      "question": "秋招时间是什么时候？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.08,
+      "cost": 0.00144
+    },
+    {
+      "question": "春招时间是什么时候？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.51,
+      "cost": 0.00135
+    },
+    {
+      "question": "网申填表入学时间怎么写？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.95,
+      "cost": 0.00137
+    },
+    {
+      "question": "简历里英语水平怎么写？",
+      "hit": true,
+      "mrr": 0.333,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.65,
+      "cost": 0.00135
+    },
+    {
+      "question": "硕士限定的算法岗要不要投？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.96,
+      "cost": 0.00135
+    },
+    {
+      "question": "RAG 是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.23,
+      "cost": 0.00142
+    },
+    {
+      "question": "Embedding 是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.83,
+      "cost": 0.00138
+    },
+    {
+      "question": "常用的向量库有哪些？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.86,
+      "cost": 0.00138
+    },
+    {
+      "question": "Agent 是什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.07,
+      "cost": 0.00136
+    },
+    {
+      "question": "Prompt 工程怎么写？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.57,
+      "cost": 0.00155
+    },
+    {
+      "question": "评测有哪些指标？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.73,
+      "cost": 0.00136
+    },
+    {
+      "question": "微调有哪些方法？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.86,
+      "cost": 0.00138
+    },
+    {
+      "question": "补知识和改能力分别用什么？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.86,
+      "cost": 0.00135
+    },
+    {
+      "question": "新大陆在福州哪个区？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.98,
+      "cost": 0.0015
+    },
+    {
+      "question": "中电福富是什么背景？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.03,
+      "cost": 0.0015
+    },
+    {
+      "question": "AI 应用开发工程师（大模型方向）要求什么技术？",
+      "hit": true,
+      "mrr": 0.5,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.42,
+      "cost": 0.00189
+    },
+    {
+      "question": "投 AI 应用岗要突出什么能力？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.05,
+      "cost": 0.00151
+    },
+    {
+      "question": "补录是什么时候？",
+      "hit": true,
+      "mrr": 0.333,
+      "faithful": true,
+      "relevant": true,
+      "latency": 1.0,
+      "cost": 0.00136
+    },
+    {
+      "question": "丽珠集团 AI 应用工程师的方向包括哪些？",
+      "hit": true,
+      "mrr": 1.0,
+      "faithful": true,
+      "relevant": true,
+      "latency": 0.84,
+      "cost": 0.00153
+    }
+  ]
+}
